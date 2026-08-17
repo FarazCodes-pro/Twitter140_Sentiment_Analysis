@@ -1,0 +1,23 @@
+{
+    "model_name": "Logistic Regression",
+    "accuracy": 0.7769619998869979,
+    "f1_score": 0.7766804542833933,
+    "classes": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "features": [
+        "aaah",
+        "aaron",
+        "ab",
+        "abc",
+        "able",
+        "able get",
+        "able go",
+        "able make",
+        "able see",
+        "absolutely"
+    ],
+    "timestamp": "2026-08-17 07:48:34"
+}
